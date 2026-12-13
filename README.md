@@ -36,8 +36,8 @@ Firmware to display images (.png .jpg) and videos (.mjpeg) stored on a SD using 
 ## Supported displays
 
 
-* ESP32-C6-1.47"
-* ESP32-C6-1.47"
+* ESP32-C6-0.96"
+* ESP32-S3-0.96"
 * ESP32-C6-1.47"
 * ESP32-2432S024 (CYD 2.4")
 * ESP32-2432S028 (CYD 2.8")
